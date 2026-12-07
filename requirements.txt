@@ -1,0 +1,14 @@
+# Core PyTorch workflow
+torch
+torchvision
+
+# Data processing and visualization
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+
+# VGG16 / TensorFlow sections in the notebook
+tensorflow
